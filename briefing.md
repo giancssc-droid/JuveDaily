@@ -1,13 +1,28 @@
-📅 Juventus - Tuesday 08 de December de 2026
+📅 Juventus - Wednesday 09 de December de 2026
 
 ⭐ Tier 1
-- «Romeo Agresti»: Tras la victoria ante el Udinese, Vicario empujó a Bremer hacia la curva para que recibiera los aplausos de los aficionados, evidenciando que la paz ha sido sellada.
-- «Fabrizio Romano»: La Juventus busca un lateral izquierdo en enero y gusta el perfil de Tagliafico, aunque aún no hay contactos formales con el Lyon ni con sus agentes.
+- «Romeo Agresti»: La Juventus fichará un lateral izquierdo en enero; la situación dependerá de oportunidades e intercambios, y aunque se valoró una posible salida de Cambiaso hace semanas, ahora es considerado indispensable debido a la falta de efectivos en esa zona.
+
+- «Fabrizio Romano»: La Juventus busca un lateral izquierdo para enero donde gusta Tagliafico, aunque aún no hay contactos oficiales con el Lyon o sus agentes, y también tiene la firme intención de fichar a un delantero para reforzar la plantilla a disposición de Spalletti.
 
 🥈 Tier 2
-- «Mirko Di Natale»: Ha habido contactos recientes por Nicolás Tagliafico, cuyo nombre sigue en la lista para reforzar el lateral izquierdo, y el Lyon podría aceptar una tarifa simbólica inferior a un millón de euros.
-- «Nicolò Schira»: La Juventus ha iniciado conversaciones preliminares para ampliar el contrato de Francisco Conceição hasta la temporada 2031-2032, considerándolo una pieza central para el presente y el futuro.
+- «Mirko Di Natale»: La Juventus no está siguiendo a Sebastiano Esposito y no ha habido contactos recientes entre las partes interesadas.
+
+- «Mirko Di Natale»: Guglielmo Vicario está convenciendo a la Juventus gracias a sus actuaciones y liderazgo, existiendo señales positivas para su compra definitiva al Tottenham, aunque los detalles se hablarán en primavera.
+
+- «Mirko Di Natale»: El joven centrocampista nacido en 2011 Ibrahima Sylla Diakhaby está bajo evaluación y el club decidirá en las próximas semanas si apuesta por su talento.
+
+- «Mirko Di Natale»: La Juventus evaluó al centrocampista Emil Molnes tras tres días de prueba en Vinovo y tomará una decisión definitiva en las próximas semanas.
+
+- «Mirko Di Natale, Mirko Di Natale»: La Juventus ha mantenido contactos recientes por Nicolás Tagliafico como opción para el lateral izquierdo, posición para la que también siguen considerando a Rayan Aït-Nouri y Alejandro Balde.
 
 📰 Periódicos
-- «Tuttosport»: Woltemade quiere quedarse en la Juventus tras ganarse a Turín y convencer a Spalletti, mientras que el Newcastle presiona por su compra definitiva y la opción de extender la cesión sigue abierta.
-- «Corriere dello Sport»: La Juventus venció 4-0 al Udinese con goles de Woltemade, Alajbegović y Boga, además de un autogol de Kabasele, permitiendo a Spalletti alcanzar la sexta posición.
+- «Tuttosport»: John Elkann tranquilizó a Spalletti de cara al mercado de enero confirmando la intención de reforzar al equipo en varias posiciones, incluido el lateral Baldé del Barcelona.
+
+- «Gazzetta dello Sport»: La lista corta de la Juventus para el lateral izquierdo incluye a Raum, Udogie, Aït-Nouri, Nagida, Mitchell, Baldé y Cardona.
+
+- «ilbianconerocom»: El 9 de enero de 2027 se reunirán los campeones de 1996 de la Juventus en la Inalpi Arena de Turín para rendir homenaje a Gianluca Vialli.
+
+- «ilbianconerocom»: Koopmeiners, Woltemade y Yildiz se entrenaron por separado como parte de la gestión de cargas de trabajo.
+
+- «Tuttosport»: Woltemade se ha ganado el cariño del mundo juventino y quiere quedarse, por lo que Spalletti se lo replantea, mientras el Newcastle presiona por su compra definitiva y sigue abierta la opción de Sørloth con Scamacca como alternativa.
